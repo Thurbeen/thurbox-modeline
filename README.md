@@ -61,6 +61,33 @@ thurbox-cli mod remove git+https://github.com/Thurbeen/thurbox-modeline
   has no clock. The pane reads nothing else outside the thurbox snapshot.
 - Linux or macOS.
 
+## Interface
+
+The modeline knows no other mod. This is everything it reads and offers, for
+anyone wiring it to something else.
+
+Reads:
+
+| Input | Shape |
+| --- | --- |
+| Settings | none |
+| `store.selected` | the selected session id, which the row follows |
+| `thurbox.sessions` | each session's `id`, `status`, `place` or `host`, `repo`, `branch`, `agent`, and `git.insertions`, `.deletions`, `.files`, `.ahead`, `.behind` |
+| `thurbox.metrics.sessions[id].agent` | `model`, `cost_usd`, `context_used_percent` |
+| `thurbox.metrics.system` | `cpu_percent`, `memory_used`, `memory_total` |
+| `thurbox.runs["utc-offset"]`, `thurbox.taken_at_ms` | the `date +%z` answer and the snapshot time, for the clock |
+| `lib.theme` | thurbox's theme roles and status glyphs |
+
+Offers:
+
+| Output | Shape |
+| --- | --- |
+| Pane | `modeline`, a one-row strip in the `modeline` slot |
+| Run | `date +%z` on the local machine, id `utc-offset`, once an hour |
+| Actions, keys, pills | none |
+
+It writes no `store` key and exposes no file or CLI.
+
 ## Develop
 
 - `selene . && stylua --check .`
