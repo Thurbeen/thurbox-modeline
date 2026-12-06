@@ -8,8 +8,8 @@ where the selected session is and how your sessions are doing.
 `demo/record.sh` records the demo with Fleet's fake runtime, so no agent runs.
 There is also an
 [MP4](https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/demo.mp4)
-and a
-[narrow terminal](https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/narrow.gif)
+and an
+[80-column recording](https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/narrow.gif)
 (`COLS=80 demo/record.sh`).
 
 From left to right, the row shows:
@@ -93,6 +93,7 @@ It writes no `store` key and exposes no file or CLI.
 
 - `selene . && stylua --check .`
 - `tests/run.sh` (needs Lua 5.4)
+- `tests/independence.sh`
 - `tests/e2e/install_draw_remove.sh` (needs tmux, `thurbox` and `thurbox-cli`)
 
 See [AGENTS.md](AGENTS.md).

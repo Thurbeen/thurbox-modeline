@@ -1,5 +1,5 @@
 name = "modeline"
-description = "A one-row modeline: place, branch, diff, session states, agent, machine load and a clock"
+description = "A one-row modeline: place, repository, branch, diff, session states, agent, machine load and a clock"
 version = "v0.1.0"
 requires_thurbox = ">=3.38.0"
 pane = { source = "plugins/88_modeline.lua", path = "mods/88_modeline.lua" }
