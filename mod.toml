@@ -1,0 +1,11 @@
+name = "modeline"
+description = "A one-row modeline: place, branch, diff, session states, agent, machine load and a clock"
+version = "v0.1.0"
+requires_thurbox = ">=3.38.0"
+pane = { source = "plugins/88_modeline.lua", path = "mods/88_modeline.lua" }
+
+[gallery]
+media = "https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/demo.gif"
+media_alt = "The modeline under thurbox's sessions list: focus moves from the agent to the sessions list and the selection steps through three sessions, and the row follows with the selected session's place, repository and diff, the count of sessions in each state, the agent, the machine's CPU and memory, and the clock"
+platforms = ["Linux", "macOS"]
+notes = "Claims no keys. Declares one capability, run, for date +%z once an hour to show the local time. Needs thurbox 3.38.0 or later."

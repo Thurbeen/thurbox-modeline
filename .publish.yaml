@@ -1,0 +1,30 @@
+version: 1
+
+forge: github
+base: main
+
+review:
+  rules:
+    - AGENTS.md
+    - README.md
+
+gate:
+  - name: lint
+    run:
+      - selene .
+      - stylua --check .
+    fix: stylua .
+  - name: unit
+    run:
+      - tests/run.sh
+  - name: e2e
+    run:
+      - tests/e2e/install_draw_remove.sh
+    instructions: >-
+      Needs tmux and `thurbox` and `thurbox-cli` on PATH (or THURBOX_BIN naming
+      their directory) at the version CI pins in .github/workflows/ci.yml. It
+      runs under a throwaway HOME and refuses an interface outside it.
+
+ci:
+  required: true
+  timeout: 15m
