@@ -83,6 +83,7 @@ Offers:
 | Output | Shape |
 | --- | --- |
 | Pane | `modeline`, a one-row strip in the `modeline` slot |
+| Capability | `run`, declared by the pane; grant it for the clock's UTC offset |
 | Run | `date +%z` on the local machine, id `utc-offset`, once an hour |
 | Actions, keys, pills | none |
 
