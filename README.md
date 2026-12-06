@@ -3,7 +3,7 @@
 A [thurbox](https://github.com/Thurbeen/thurbox) pane: one row that shows
 where the selected session is and how your sessions are doing.
 
-![The modeline under thurbox's sessions list: the selection steps through three sessions, and the row follows with the selected session's place, repository and diff, the count of sessions in each state, the agent, the machine's CPU and memory, and the clock](https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/demo.gif)
+![The modeline under thurbox's sessions list: focus moves from the agent to the sessions list and the selection steps through three sessions, and the row follows with the selected session's place, repository and diff, the count of sessions in each state, the agent, the machine's CPU and memory, and the clock](https://github.com/Thurbeen/thurbox-modeline/releases/download/v0.1.0/demo.gif)
 
 `demo/record.sh` records the demo with Fleet's fake runtime, so no agent runs.
 There is also an
@@ -24,7 +24,8 @@ From left to right, the row shows:
 - a clock.
 
 Context, CPU and memory turn to the theme's warning colour at 70% and to its
-danger colour at 90%. On a narrow terminal the row drops whole facts in this
+danger colour at 90%. The row uses only theme colours, so it follows your
+theme. On a narrow terminal the row drops whole facts in this
 order: machine load, cost, file and commit counts, model, place, repository,
 clock, context, `+`/`−` counts, state counts, branch.
 
@@ -36,6 +37,7 @@ thurbox-cli mod check
 ```
 
 The modeline is a strip, so thurbox places it without a layout edit.
+`thurbox-cli mod update` fetches a newer version.
 
 ## Keys
 
