@@ -48,7 +48,7 @@ None.
 ## Remove
 
 ```sh
-thurbox-cli mod remove modeline
+thurbox-cli mod remove git+https://github.com/Thurbeen/thurbox-modeline
 ```
 
 ## Requirements
