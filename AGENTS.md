@@ -27,7 +27,7 @@ selected session and the machine. Read README.md first.
 | --- | --- |
 | `selene . && stylua --check .` | The Lua is sound and stays in the sandbox |
 | `tests/run.sh` | The row's content and narrowing, under Lua 5.4 with the kernel stubbed |
-| `tests/independence.sh` | No other mod is named or reached, and README.md documents the Interface |
+| `tests/independence.sh` | No other mod's repository is named or required, and README.md has an Interface section |
 | `tests/e2e/install_draw_remove.sh` | `mod install`, `mod check` and `mod remove` in a real thurbox |
 
 The e2e runs under a throwaway HOME. Inside a thurbox session,
