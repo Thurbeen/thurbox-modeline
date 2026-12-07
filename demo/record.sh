@@ -91,7 +91,7 @@ case "$UI_DIR" in "$ROOT"/*) ;; *) echo "interface '$UI_DIR' is outside the sand
 CONFIG="$(dirname "$UI_DIR")"
 "$THURBOX_CLI" mod install "$REPO" >/dev/null
 printf '[features]\nversion_check = false\nauto_update = false\nnotifications = false\n' >"$CONFIG/settings.toml"
-printf '{"theme": "%s"}\n' "${THEME:-doom}" >"$CONFIG/interface.json"
+printf '{"theme": "doom"}\n' >"$CONFIG/interface.json"
 
 cat >"$ROOT/run.sh" <<RUN
 export TERM=xterm-256color COLORTERM=truecolor SHELL=/bin/sh PS1='\$ '

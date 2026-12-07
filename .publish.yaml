@@ -20,6 +20,9 @@ gate:
   - name: independence
     run:
       - tests/independence.sh
+  - name: media
+    run:
+      - tests/media.sh
   - name: e2e
     run:
       - tests/e2e/install_draw_remove.sh
