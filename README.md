@@ -37,6 +37,7 @@ thurbox-cli mod check
 ```
 
 The modeline is a strip, so thurbox places it without a layout edit.
+`RECIPE.md` tells the agent that installs the mod what it needs and offers.
 `thurbox-cli mod update` fetches a newer version.
 
 ## Keys
@@ -83,7 +84,7 @@ Offers:
 | Output | Shape |
 | --- | --- |
 | Pane | `modeline`, a one-row strip in the `modeline` slot |
-| Capability | `run`, declared by the pane; grant it for the clock's UTC offset |
+| Capability | `run`, declared by the pane and held once it loads, for the clock's UTC offset |
 | Run | `date +%z` on the local machine, id `utc-offset`, once an hour |
 | Actions, keys, pills | none |
 
@@ -94,6 +95,7 @@ It writes no `store` key and exposes no file or CLI.
 - `selene . && stylua --check .`
 - `tests/run.sh` (needs Lua 5.4)
 - `tests/independence.sh`
+- `tests/recipe.sh`
 - `tests/e2e/install_draw_remove.sh` (needs tmux, `thurbox` and `thurbox-cli`)
 
 See [AGENTS.md](AGENTS.md).
