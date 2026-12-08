@@ -20,6 +20,7 @@ gate:
   - name: independence
     run:
       - tests/independence.sh
+      - tests/recipe.sh
   - name: media
     run:
       - tests/media.sh
